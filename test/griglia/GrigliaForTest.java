@@ -9,6 +9,7 @@ import java.util.ArrayList;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
+
 class GrigliaForTest {
 
     /** Una griglia 3 × 4 con le lettere da «a» a «l», riga per riga; la casella (1, 1) è vuota. */
